@@ -1,0 +1,78 @@
+[
+    {
+        "titulo": "El Poder del Silencio (Pausa Mental)",
+        "escenario": "Sientes la mente saturada por la sobrecarga de información diaria. ¿Qué tipo de pausa mental es más efectiva para 'resetear' el foco?",
+        "imagen": "img/simulador/autocuidado/pausasilencio.jpg",
+        "opciones": [
+            { "texto": "Buscar un momento de silencio (1 a 5 minutos) y concentración en la respiración (Mindfulness) para desenganchar el pensamiento.", "clase": "opcion-celeste", "esCorrecta": true },
+            { "texto": "Revisar las redes sociales para distraerse.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Empezar una tarea totalmente nueva para cambiar el foco.", "clase": "opcion-verde", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Practicar unos minutos de silencio y atención a la respiración permite que tu mente recupere el foco y elimine la fatiga acumulada.",
+        "feedbackIncorrecto": "☹️ Lo mejor es dedicar unos minutos al silencio y la respiración consciente 😁, de lo contrario solo estarás saturando más tu cerebro con nuevos estímulos."
+    },
+    {
+        "titulo": "Postura del Cuello (Tecnología)",
+        "escenario": "Pasas varias horas al día mirando el celular. ¿Cuál es la mejor práctica para evitar el 'cuello de texto' y la tensión cervical?",
+        "imagen": "img/simulador/autocuidado/usocelularcuello.jpg",
+        "opciones": [
+            { "texto": "Inclinar la cabeza 45 grados hacia adelante, pero asegurarte de tener la espalda recta.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Usar auriculares y mirar la pantalla con un solo ojo.", "clase": "opcion-celeste", "esCorrecta": false },
+            { "texto": "Levantar el dispositivo móvil a la altura de los ojos y llevar el mentón ligeramente hacia atrás, manteniendo la cabeza sobre la columna vertebral.", "clase": "opcion-verde", "esCorrecta": true }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Mantener el celular a la altura de tu vista evita que el cuello soporte un peso excesivo y previene lesiones cervicales crónicas.",
+        "feedbackIncorrecto": "☹️ Lo ideal es elevar el dispositivo a la altura de tus ojos 😁, de lo contrario ejerces una presión dañina sobre tu columna cervical al inclinar la cabeza."
+    },
+    {
+        "titulo": "Higiene del Sueño",
+        "escenario": "Quieres mejorar tu calidad de sueño. ¿Cuál de estas prácticas está **en contra** de una buena higiene del sueño?",
+        "imagen": "img/simulador/autocuidado/buensueño.jpg",
+        "opciones": [
+            { "texto": "Mantener la habitación oscura, fresca y silenciosa.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Cenar grandes cantidades de comida justo antes de acostarse.", "clase": "opcion-celeste", "esCorrecta": true },
+            { "texto": "Establecer una hora fija para acostarse y levantarse, incluso los fines de semana.", "clase": "opcion-verde", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Debes evitar las comidas pesadas antes de dormir para que tu cuerpo pueda descansar en lugar de trabajar en una digestión difícil.",
+        "feedbackIncorrecto": "☹️ Lo adecuado es tener una cena ligera y alejada de la hora de dormir 😁, de lo contrario la actividad metabólica interferirá con la calidad de tu descanso."
+    },
+    {
+        "titulo": "Hidratación y Rendimiento",
+        "escenario": "Sientes un ligero dolor de cabeza y fatiga a mitad de la tarde, pero no has bebido agua en horas. ¿Qué debería ser tu primera acción de autocuidado?",
+        "imagen": "img/simulador/autocuidado/tomaragua.jpg",
+        "opciones": [
+            { "texto": "Tomar un analgésico y seguir trabajando, esperando que el dolor pase.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Tomar una bebida energética o un café fuerte.", "clase": "opcion-verde", "esCorrecta": false },
+            { "texto": "Beber un vaso grande de agua (o té de hierbas) y hacer una breve pausa para estirar el cuerpo.", "clase": "opcion-celeste", "esCorrecta": true }
+        ],
+        "feedbackCorrecto": "¡Excelente! 😁 Beber agua es la solución más efectiva para combatir la fatiga y el dolor de cabeza provocado por la deshidratación leve.",
+        "feedbackIncorrecto": "☹️ Lo ideal es hidratarte con agua o infusiones naturales de forma inmediata 😁, de lo contrario seguirás sintiendo cansancio y falta de concentración."
+    },
+    {
+        "titulo": "Pranayama (Respiración Alternada)",
+        "escenario": "Quieres una técnica de respiración (Pranayama) para equilibrar y calmar la mente y el sistema nervioso. ¿Cuál técnica se enfoca en este equilibrio?",
+        "imagen": "img/simulador/autocuidado/prnayama.jpg",
+        "opciones": [
+            { "texto": "Respiración de fuego (Kapalabhati), por su intensidad.", "clase": "opcion-verde", "esCorrecta": false },
+            { "texto": "Respiración Alternada (Nadi Shodhana), inhalando por una fosa y exhalando por la opuesta, de forma rítmica.", "clase": "opcion-naranja", "esCorrecta": true },
+            { "texto": "Respiración de 'Bufido' (Bhastrika), que es rápida y forzada.", "clase": "opcion-celeste", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 La respiración alternada equilibra tu sistema nervioso y es la técnica más recomendada para calmar la ansiedad rápidamente.",
+        "feedbackIncorrecto": "☹️ Lo mejor es practicar la Respiración Alternada (Nadi Shodhana) para equilibrarte 😁, de lo contrario las técnicas rápidas podrían activarte o estresarte más."
+    },
+    {
+        "titulo": "Límites Digitales",
+        "escenario": "Tu jefe (o cliente) te envía un mensaje de trabajo a las 22:30 hs. ¿Cuál es la mejor práctica de autocuidado para proteger tu tiempo de descanso?",
+        "imagen": "img/simulador/autocuidado/mensajestardios.jpg",
+        "opciones": [
+            { "texto": "Responder inmediatamente para demostrar compromiso, aunque estés agotado.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Responder al día siguiente, durante el horario laboral, y activar el modo 'No Molestar' para las notificaciones de trabajo fuera de horario.", "clase": "opcion-verde", "esCorrecta": true },
+            { "texto": "Dejar el celular cerca de la cama, con el volumen alto, para estar disponible ante cualquier emergencia.", "clase": "opcion-celeste", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Excelente! 😁 Respetar tus horarios y desconectar las notificaciones es vital para evitar el agotamiento y proteger tu salud mental a largo plazo.",
+        "feedbackIncorrecto": "☹️ Lo ideal es responder solo durante el horario laboral y activar el modo 'No Molestar' 😁, de lo contrario perderás tu tiempo de recuperación y calidad de vida."
+    }
+]
+
+
+
+

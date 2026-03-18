@@ -1,0 +1,76 @@
+[
+    {
+        "titulo": "Cadena de Supervivencia",
+        "escenario": "En el caso de un colapso súbito (posible paro cardíaco), ¿cuál es el eslabón más importante y que debe realizarse primero por el testigo?",
+        "imagen": "img/simulador/socorrismo/parocardiaco.jpg",
+        "opciones": [
+            { "texto": "Administrar un medicamento cardíaco al paciente.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Reconocimiento temprano y activación del sistema de emergencias (llamada al 911 o equivalente).", "clase": "opcion-celeste", "esCorrecta": true },
+            { "texto": "Buscar un desfibrilador (DEA) antes de hacer cualquier otra cosa.", "clase": "opcion-verde", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Debes llamar inmediatamente al número de emergencias para asegurar la llegada de ayuda profesional y activar la cadena de vida.",
+        "feedbackIncorrecto": "☹️ Lo ideal es activar el sistema de emergencias de inmediato 😁, de lo contrario la ayuda especializada no llegará a tiempo para salvar al paciente."
+    },
+    {
+        "titulo": "Desmayo (Lipothymia)",
+        "escenario": "Una persona se siente mareada y está a punto de desmayarse. ¿Qué posición debes recomendarle para evitar la caída y mejorar el flujo sanguíneo al cerebro?",
+        "imagen": "img/simulador/socorrismo/desmayo.jpg",
+        "opciones": [
+            { "texto": "Hacerla caminar para que se airee.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Acostarla boca arriba (decúbito supino) y elevar sus piernas unos 30 cm (posición antishock).", "clase": "opcion-verde", "esCorrecta": true },
+            { "texto": "Sentarla con la cabeza inclinada hacia adelante y entre las rodillas.", "clase": "opcion-celeste", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Excelente! 😁 Debes acostar a la persona y elevar sus piernas para facilitar que la sangre oxigenada regrese rápidamente al cerebro.",
+        "feedbackIncorrecto": "☹️ Lo ideal es acostar a la persona boca arriba con las piernas elevadas 😁, de lo contrario la presión seguirá baja y el desmayo podría prolongarse."
+    },
+    {
+        "titulo": "Obstrucción de Vía Aérea",
+        "escenario": "Un adulto está consciente, pero tose de manera débil y no puede hablar después de atragantarse. ¿Qué maniobra de socorrismo debe aplicarse inmediatamente?",
+        "imagen": "img/simulador/socorrismo/obstruccionviasaereas.jpg",
+        "opciones": [
+            { "texto": "Intentar sacar el objeto con los dedos (maniobra de barrido).", "clase": "opcion-celeste", "esCorrecta": false },
+            { "texto": "Animarlo a seguir tosiendo fuertemente, y si la tos es ineficaz, aplicar la Maniobra de Heimlich (compresiones abdominales).", "clase": "opcion-naranja", "esCorrecta": true },
+            { "texto": "Darle pequeños golpes en la espalda de manera suave.", "clase": "opcion-verde", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Debes realizar la Maniobra de Heimlich si la persona no puede expulsar el objeto por sí misma para liberar sus vías respiratorias.",
+        "feedbackIncorrecto": "☹️ Lo ideal es aplicar compresiones abdominales (Heimlich) si la tos es ineficaz 😁, de lo contrario la persona podría asfixiarse por completo."
+    },
+    {
+        "titulo": "Heridas y Limpieza",
+        "escenario": "Tienes una herida superficial pero sucia con tierra. Después de detener el sangrado, ¿cuál es el método más seguro y eficaz para limpiar la herida antes de vendar?",
+        "imagen": "img/simulador/socorrismo/heridasangrante.jpg",
+        "opciones": [
+            { "texto": "Lavar la herida suavemente con agua potable (o suero fisiológico) y jabón neutro.", "clase": "opcion-verde", "esCorrecta": true },
+            { "texto": "Aplicar alcohol o agua oxigenada para desinfectar.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Limpiar con algodón seco y luego aplicar un poco de yodo.", "clase": "opcion-celeste", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Excelente! 😁 Debes lavar siempre las heridas con agua y jabón neutro, ya que es la forma más segura de prevenir infecciones sin dañar la piel.",
+        "feedbackIncorrecto": "☹️ Lo ideal es utilizar agua potable y jabón para arrastrar la suciedad 😁, de lo contrario el alcohol o yodo pueden irritar y quemar los tejidos sanos."
+    },
+    {
+        "titulo": "Traumatismo por Caída",
+        "escenario": "Un niño se cae de un columpio y se golpea la cabeza. Está consciente pero llora. ¿Cuál es el signo de alarma que justifica llamar a emergencias inmediatamente?",
+        "imagen": "img/simulador/socorrismo/caidadecolumpio.jpg",
+        "opciones": [
+            { "texto": "El llanto leve y el chichón visible.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Dolor en el lugar exacto del golpe.", "clase": "opcion-verde", "esCorrecta": false },
+            { "texto": "Pérdida de conocimiento, vómitos repetitivos, somnolencia excesiva o sangrado/líquido claro por nariz u oído.", "clase": "opcion-celeste", "esCorrecta": true }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Debes activar emergencias si aparecen vómitos, sueño excesivo o confusión, ya que indican una posible lesión interna grave.",
+        "feedbackIncorrecto": "☹️ Lo ideal es vigilar signos neurológicos como vómitos o somnolencia extrema 😁, de lo contrario podrías ignorar una emergencia médica cerebral."
+    },
+    {
+        "titulo": "Reconocimiento de ACV (Accidente Cerebrovascular)",
+        "escenario": "Sospechas que un compañero está sufriendo un ACV. ¿Qué técnica de reconocimiento rápido (como la mnemotecnia **F.A.S.T.**) te ayuda a confirmar la emergencia?",
+        "imagen": "img/simulador/socorrismo/ACV.jpg",
+        "opciones": [
+            { "texto": "Evaluar la Cara (Face), Brazos (Arms), Habla (Speech) y Tiempo (Time para llamar a emergencias).", "clase": "opcion-verde", "esCorrecta": true },
+            { "texto": "Pedirle que beba agua para ver si está sediento.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Controlar únicamente el pulso radial y la presión arterial.", "clase": "opcion-celeste", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Excelente! 😁 Debes usar la prueba F.A.S.T. para detectar debilidad en el rostro o brazos, esto permite una atención médica rápida y vital.",
+        "feedbackIncorrecto": "☹️ Lo ideal es observar si hay asimetría en la cara, brazos o dificultad para hablar 😁, de lo contrario perderás tiempo crítico para el tratamiento."
+    }
+]
+
+

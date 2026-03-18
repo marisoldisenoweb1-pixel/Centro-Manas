@@ -1,0 +1,76 @@
+[
+    {
+        "titulo": "Riesgo de Caídas",
+        "escenario": "Tu abuela (o un niño pequeño) vive en casa y tienes una alfombra de gran tamaño en el living. ¿Qué medida de prevención de caídas es fundamental?",
+        "imagen": "img/simulador/riesgohogar/caidaporalfombra.jpg",
+        "opciones": [
+            { "texto": "Asegurar la alfombra al suelo utilizando una base antideslizante, especialmente en los bordes.", "clase": "opcion-naranja", "esCorrecta": true },
+            { "texto": "Enrollar la alfombra solo cuando no hay visitas.", "clase": "opcion-verde", "esCorrecta": false },
+            { "texto": "Dejar la alfombra como está, ya que las caídas son inevitables.", "clase": "opcion-celeste", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Debes fijar siempre las alfombras con bases antideslizantes para eliminar el riesgo de tropiezos y resbalones.",
+        "feedbackIncorrecto": "☹️ Lo ideal es asegurar los bordes con materiales antideslizantes 😁, de lo contrario podrías causar una caída grave a un familiar."
+    },
+    {
+        "titulo": "Intoxicación por Productos químicos",
+        "escenario": "Tienes productos de limpieza (lavandina, detergente, etc.) y medicamentos en el hogar. ¿Dónde deben almacenarse si hay niños pequeños?",
+        "imagen": "img/simulador/riesgohogar/intoxicacionporquimicos.jpg",
+        "opciones": [
+            { "texto": "En un estante alto del baño, sin cerradura.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Debajo del lavadero de la cocina, siempre que estén en sus envases originales.", "clase": "opcion-verde", "esCorrecta": false },
+            { "texto": "Bajo llave o en armarios altos y cerrados, fuera del alcance y vista de los niños.", "clase": "opcion-celeste", "esCorrecta": true }
+        ],
+        "feedbackCorrecto": "¡Excelente! 😁 Debes mantener siempre los químicos y remedios bajo llave o en altura para garantizar la seguridad de los niños.",
+        "feedbackIncorrecto": "☹️ Lo ideal es utilizar el bloqueo físico mediante cerraduras o estantes altos 😁, de lo contrario los niños podrían sufrir una intoxicación accidental."
+    },
+    {
+        "titulo": "Monopatín Eléctrico (Batería)",
+        "escenario": "Estás cargando la batería de tu monopatín eléctrico en casa. ¿Qué precaución debes tomar para prevenir riesgos de incendio?",
+        "imagen": "img/simulador/riesgohogar/monopatinscooterelectrico.png",
+        "opciones": [
+            { "texto": "Utilizar siempre el cargador original, cargar sobre una superficie no inflamable y desconectar el cargador una vez completada la carga.", "clase": "opcion-naranja", "esCorrecta": true },
+            { "texto": "Cargar la batería toda la noche sin supervisión.", "clase": "opcion-celeste", "esCorrecta": false },
+            { "texto": "Cargar sobre superficies inflamables (alfombras) para amortiguar el calor.", "clase": "opcion-verde", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Muy bien! 😁 Debes usar siempre el cargador oficial y superficies frescas para evitar el sobrecalentamiento de las baterías de litio.",
+        "feedbackIncorrecto": "☹️ Lo ideal es cargar el equipo bajo supervisión y sobre superficies no inflamables 😁, de lo contrario existe un alto riesgo de cortocircuito o incendio."
+    },
+    {
+        "titulo": "Monopatín Eléctrico (Circulación)",
+        "escenario": "Vas a usar tu monopatín eléctrico para un trayecto corto. ¿Qué elemento de seguridad es indispensable, incluso para distancias cortas?",
+        "imagen": "img/simulador/riesgohogar/monopatinycasco.jpg",
+        "opciones": [
+            { "texto": "Guantes para evitar ampollas.", "clase": "opcion-celeste", "esCorrecta": false },
+            { "texto": "Casco protector homologado y ropa visible (si es de noche).", "clase": "opcion-verde", "esCorrecta": true },
+            { "texto": "Solo rodilleras, ya que las caídas son a baja velocidad.", "clase": "opcion-naranja", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Debes utilizar siempre casco y ropa reflectante, ya que son tu única protección real ante un impacto o caída.",
+        "feedbackIncorrecto": "☹️ Lo ideal es proteger siempre tu cabeza con un casco homologado 😁, de lo contrario un golpe leve podría tener consecuencias fatales."
+    },
+    {
+        "titulo": "Incendios en la Cocina",
+        "escenario": "Se prende fuego la sartén mientras cocinas con aceite. ¿Qué es lo primero que debes hacer, asumiendo que es un fuego pequeño?",
+        "imagen": "img/simulador/riesgohogar/incendiosarten.jpg",
+        "opciones": [
+            { "texto": "Arrojar agua sobre la sartén para apagar las llamas inmediatamente.", "clase": "opcion-celeste", "esCorrecta": false },
+            { "texto": "Llevar la sartén rápidamente al lavadero para mojarla.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Apagar el fuego de la cocina y sofocar las llamas cubriendo la sartén con una tapa o un paño húmedo.", "clase": "opcion-verde", "esCorrecta": true }
+        ],
+        "feedbackCorrecto": "¡Excelente! 😁 Debes cortar el calor y sofocar el fuego con una tapa; nunca uses agua sobre aceite porque causará una explosión.",
+        "feedbackIncorrecto": "☹️ Lo ideal es quitar el oxígeno tapando la sartén de inmediato 😁, de lo contrario el fuego se dispersará violentamente si usas agua."
+    },
+    {
+        "titulo": "Productos Vencidos",
+        "escenario": "Encuentras un medicamento con la fecha de vencimiento superada por dos meses. ¿Cuál es el procedimiento de descarte correcto en Argentina?",
+        "imagen": "img/simulador/riesgohogar/medicamentovencido.jpg",
+        "opciones": [
+            { "texto": "Separarlos y llevarlos a un 'Punto Limpio' o farmacia que participe en programas de recolección de medicamentos vencidos.", "clase": "opcion-celeste", "esCorrecta": true },
+            { "texto": "Tirar las pastillas directamente al inodoro o al cesto de basura común para que sean eliminadas.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Guardarlos en el botiquín, ya que la fecha de vencimiento es solo una guía.", "clase": "opcion-verde", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Debes disponer los fármacos en puntos de recolección especiales para evitar contaminar el agua y el suelo de tu comunidad.",
+        "feedbackIncorrecto": "☹️ Lo ideal es llevar los medicamentos vencidos a farmacias o puntos limpios autorizados 😁, de lo contrario dañas el medio ambiente tirándolos a la basura."
+    }
+]
+
+

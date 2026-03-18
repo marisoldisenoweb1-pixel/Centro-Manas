@@ -1,0 +1,85 @@
+/* ==========================================================================
+   ESTILOS ESPECÍFICOS - PÁGINA PREVENCIÓN
+   ========================================================================== */
+
+/* --- BOTÓN INTERACTIVO --- */
+.btn-seccion-container {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.boton-moderno-interactivo {
+    background-color: #008000;
+    color: white !important;
+    padding: 18px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 15px;
+    display: inline-block;
+    transition: all 0.3s ease;
+    border: 2px solid #008000;
+    box-shadow: 0 4px 15px rgba(0, 128, 0, 0.2);
+}
+
+.boton-moderno-interactivo:hover {
+    background-color: white;
+    color: #008000 !important;
+    transform: translateY(-3px);
+}
+
+/* --- GRID DE CURSOS --- */
+.grid-cursos {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.lista-con-checks {
+    list-style: none;
+    flex: 1;
+}
+
+.lista-con-checks li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #333;
+}
+
+/* El check verde */
+.lista-con-checks li::before {
+    content: '✔';
+    position: absolute;
+    left: 0;
+    color: #008000;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* --- RESPONSIVE PREVENCIÓN --- */
+@media (max-width: 768px) {
+    .grid-cursos {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .boton-moderno-interactivo {
+        width: 100%;
+        font-size: 13px;
+        padding: 15px 10px;
+    }
+}
+
+
+
+
+
+
+
+
+
+

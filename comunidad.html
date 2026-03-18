@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro Manas - Comunidad</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/comunidad.css">
+    <link rel="shortcut icon" href="img/logo centro manas verde.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <a class="a-logo" href="index.html">
+            <img src="img/logo centro manas verde.jpeg" alt="logo centro manas">
+            <div class="header-text-container">
+                <h1>centro manas</h1>
+                <h2 class="first-letter-uppercase">El conocimiento que preserva, la formación que humaniza.</h2>
+            </div>
+        </a>
+        <nav class="navegacion">
+            <a href="index.html">inicio</a>
+            <a href="prevencion.html">prevención</a>
+            <a href="autocuidado.html">autocuidado</a>
+            <a href="socorrismo.html">socorrismo</a>
+            <a href="simulador.html">simulador</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="banner">
+            <img src="img/banner comunidad.jpg" alt="Banner Comunidad Manas" width="100%">
+        </div>
+
+        <div class="main-wrapper">
+            <div class="comunidad">
+                
+                <div class="comu caja-blanca-estilo">
+                    <h3 class="titulo-comunidad">Comunidad Manas</h3>
+                    <h4 class="subtitulo-comunidad">Beneficios vigentes desde 01 de julio de 2025.</h4>
+
+                    <p class="texto-comunidad">
+                        Formar parte de nuestra comunidad tiene recompensa. Por cada actividad que realizas, sumas Puntos por Formación 
+                        acumulables, que podrás canjear por beneficios exclusivos, descriptos en el catálogo vigente.
+                        <br> 
+                        <strong>¡Tu compromiso con el conocimiento ahora tiene recompensa!</strong>
+                    </p>
+                </div>
+
+                <div class="catalogo-container">
+                    <h5><i class="fa-solid fa-gift"></i> Puntos por Formación</h5>
+                    <div class="carrousel-wrapper">
+                        <div class="carrousel">
+                            <button id="prev" class="nav-btn" aria-label="Anterior">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </button> 
+                            
+                            <div class="viewer-container">
+                                <img id="viewer" src="img/catalogo/Portadapxf.JPG" alt="Flyer portada pxf">
+                            </div>
+
+                            <button id="next" class="nav-btn" aria-label="Siguiente">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="infografia-puntos-container">
+                    <div class="infografia-puntos">
+                        <h3 class="titulo-seccion-puntos">¿Cómo funciona el Programa?</h3>
+                        <div class="pasos-container">
+                            <div class="paso">
+                                <span class="paso-numero">1</span>
+                                <p><strong>SUMÁ PUNTOS:</strong> Participá en nuestros cursos, aprobá evaluaciones con éxito o referí a otros alumnos para acumular puntos por formación.</p>
+                            </div>
+                            <div class="paso">
+                                <span class="paso-numero">2</span>
+                                <p><strong>REGISTRO DE TU PROGRESO:</strong> Los puntos se asocian a tu DNI o Pasaporte, entre los días 13 a 17 de cada mes. Recordá que tienen una vigencia de <strong>18 meses</strong> desde su asignación.</p>
+                            </div>
+                            <div class="paso">
+                                <span class="paso-numero">3</span>
+                                <p><strong>ELEGÍ Y CANJEÁ:</strong> Accedé al botón de <strong>Catálogo y Canje</strong> para ver las opciones disponibles y completar tu solicitud en el momento.</p>
+                            </div>
+                            <div class="paso">
+                                <span class="paso-numero">4</span>
+                                <p><strong>RECIBÍ TU BENEFICIO:</strong> Una vez verificado tu saldo, recibirás tu premio digital por mail o coordinaremos la entrega si es un beneficio físico.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contenedor-botones-puntos">
+                    <div class="referir-amigo">
+                        <a target="_blank"
+                            href="https://docs.google.com/forms/d/e/1FAIpQLScVE3nHev0p7w1LPndSQ2yvs-_OI0AVbD13nIrNlsSumJKV3A/viewform?usp=publish-editor">
+                            Sumar puntos por Referidos
+                        </a>
+                    </div>
+                    <div class="obtenetuspremios">
+                        <a target="_blank"
+                            href="https://docs.google.com/forms/d/e/1FAIpQLScq39G-7ovcdV_QhKkJJodR_G-9q3B4IPJyMkEt0KDH8kYJEA/viewform?usp=publish-editor">
+                            Ver Catálogo y Canjear
+                        </a>
+                    </div>
+                </div>
+
+                <div class="faq-programa-container">
+                    <div class="faq-programa">
+                        <h3 class="titulo-seccion-puntos">Programa Puntos por Formación - FAQ</h3>
+                        
+                        <details>
+                            <summary>¿Qué es el Programa Puntos por Formación?</summary>
+                            <p>Es un sistema de reconocimiento que premia tu participación en nuestras actividades de prevención, autocuidado y socorrismo. A través del programa, acumulás puntos por tu compromiso con el aprendizaje y podés canjearlos por beneficios exclusivos.</p>
+                        </details>
+
+                        <details>
+                            <summary>¿Quiénes pueden participar del programa?</summary>
+                            <p>El programa está destinado exclusivamente a personas físicas que participen en nuestras actividades formativas. No participan: Empresas o instituciones como tales; Personal interno, docentes, colaboradores o proveedores mientras tengan vínculo activo.</p>
+                        </details>
+
+                        <details>
+                            <summary>¿Cómo se obtienen los puntos?</summary>
+                            <p>Podés obtener puntos por inscribirte en nuestros cursos, finalizar evaluaciones, obtener resultados destacados, referir a otras personas o compartir testimonios validados. Los puntos se asignan según el valor académico de cada actividad.</p>
+                        </details>
+
+                        <details>
+                            <summary>¿Cómo se registran mis puntos?</summary>
+                            <p>Los puntos se registran a tu nombre utilizando tu número de DNI o pasaporte. Cada participante tiene su propio saldo individual, que no puede ser gestionado por terceros.</p>
+                        </details>
+
+                        <details>
+                            <summary>¿Los puntos tienen valor en dinero o son transferibles?</summary>
+                            <p>No. Los puntos no son dinero, no tienen valor monetario y no pueden canjearse por efectivo. Asimismo, son personales e intransferibles; no se pueden compartir ni combinar entre participantes.</p>
+                        </details>
+
+                        <details>
+                            <summary>¿Cuánto tiempo duran los puntos?</summary>
+                            <p>Los puntos tienen una vigencia de 18 meses desde su asignación. Recibirás avisos con 60 y 30 días de anticipación antes de que vencan y se eliminen automáticamente.</p>
+                        </details>
+
+                        <details>
+                            <summary>¿Qué es el Material Gráfico de Prevención Personalizado?</summary>
+                            <p>Es un material educativo digital, listo para imprimir, para que puedas exhibirlo en tu entorno cotidiano, promoviendo mensajes de cuidado y prevención.</p>
+                        </details>
+
+                        <details>
+                            <summary>¿Cómo realizo un canje y qué pasa si hay demoras?</summary>
+                            <p>Elegís el beneficio en el formulario, verificamos tu saldo y confirmamos el canje. Si el beneficio es físico y hay demoras en el envío, te informaremos el seguimiento y gestionaremos el reclamo ante el operador logístico.</p>
+                        </details>
+
+                        <details>
+                            <summary>¿Puedo cambiar un beneficio solicitado?</summary>
+                            <p>No. Una vez aprobado el canje y descontados los puntos, no se admiten cambios ni devoluciones, salvo error imputable a la organización.</p>
+                        </details>
+
+                        <details>
+                            <summary>¿El catálogo de beneficios puede cambiar?</summary>
+                            <p>Sí. El catálogo se puede actualizar según disponibilidad o mejoras del programa, sin afectar los canjes que ya hayan sido aprobados.</p>
+                        </details>
+                    </div>
+                </div>
+
+            </div> </div> <div class="contacto" id="contacto">
+            <article class="contacto-info">
+                <div class="texto-contacto">
+                    <h3 class="first-letter-uppercase">contacto</h3>
+                    <h4>Informes y contacto:</h4>
+                    <p>contactocentromanas@gmail.com</p>
+                    <p>Whatsapp al +54 9 11 5388 6845</p>
+                    <p>Lunes a viernes de 9 a 17 hs.</p>
+                    <p>Buenos Aires, Argentina</p>
+                </div>
+            </article>
+
+            <article class="contacto-mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.4891778540746!2d-58.44375720000001!3d-34.591789799999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb5f442c6735f%3A0x8a824ef8aef78445!2sHumboldt%20837%2C%20C1414CSQ%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1772471109678!5m2!1ses-419!2sar" width="100%" height="250" style="border:0;"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <nav class="navegacion-footer">
+            <a href="comunidad.html">Comunidad Manas</a>
+            <a href="terminos.html">Preguntas Frecuentes</a>
+        </nav>
+        <p>Todos los derechos reservados © - 2025</p>
+        <div class="redes-sociales">
+            <a target="_blank" href="https://www.instagram.com/centromanas/" aria-label="Instagram"><i class="fa-brands fa-square-instagram"></i></a>
+            <a target="_blank" href="https://www.facebook.com/centromanas" aria-label="Facebook"><i class="fa-brands fa-square-facebook"></i></a>
+            <a target="_blank" href="https://www.linkedin.com/company/centro-manas-p-a-s/?viewAsMember=true" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+    </footer>
+
+    <button id="btn-subir" class="btn-subir" title="Subir al inicio">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <script src="js/index.js"></script>
+    <script src="js/catalogo.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

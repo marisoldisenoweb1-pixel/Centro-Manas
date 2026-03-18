@@ -1,0 +1,268 @@
+/* ==========================================================================
+   ESTILOS ESPECÍFICOS - COMUNIDAD Y CATÁLOGO (VERSIÓN FINAL CONSOLIDADA)
+   ========================================================================== */
+
+.comunidad {
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+/* --- TÍTULOS Y JERARQUÍA --- */
+.comunidad .titulo-comunidad {
+    font-size: clamp(2.2rem, 5vw, 3rem) !important; 
+    color: #008000;
+    text-align: center;
+    font-weight: 800;
+    font-family: "Quicksand", sans-serif;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.subtitulo-comunidad {
+    color: #555;
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 400;
+    font-size: 1.1rem;
+}
+
+.comunidad .titulo-seccion-puntos {
+    font-size: 1.7rem !important; 
+    color: #008000 !important;
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: 700;
+    font-family: "Quicksand", sans-serif;
+}
+
+/* --- SECCIÓN CARRUSEL (H5 Y VISOR ESTABLE) --- */
+.catalogo-container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 35px 20px;
+    border-radius: 20px;
+    text-align: center;
+    border: 2px solid #008000;
+    max-width: 950px;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgba(0, 128, 0, 0.1);
+}
+
+.catalogo-container h5 {
+    color: #008000;
+    font-family: "Quicksand", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.carrousel-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.carrousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.viewer-container {
+    flex-grow: 1;
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 0 0 15px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+#viewer {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.nav-btn {
+    background-color: #008000 !important;
+    color: white !important;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.nav-btn:hover {
+    background-color: #FF9800 !important;
+    transform: scale(1.1);
+}
+
+/* --- INFOGRAFÍA Y FAQ (COLOR ARENA #e1d6b9 Y EFECTO HOVER) --- */
+.infografia-puntos-container, 
+.faq-programa-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 0 20px;
+}
+
+.infografia-puntos, 
+.faq-programa {
+    max-width: 800px; 
+    width: 100%;
+    padding: 40px;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #e1d6b9, #ede4ce);
+    box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Pasos con desplazamiento a la derecha corregido */
+.paso {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 18px 25px;
+    border-radius: 18px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease; /* Transición para el hover */
+}
+
+.paso:hover {
+    transform: translateX(15px);
+    background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.paso-numero {
+    background: #008000;
+    color: white;
+    min-width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* --- BOTONES DE ACCIÓN (NIVELADOS A 0.95rem) --- */
+.contenedor-botones-puntos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.referir-amigo a, .obtenetuspremios a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    border-radius: 50px;
+    transition: all 0.4s ease;
+    height: 65px;
+    padding: 0 40px;
+    box-sizing: border-box;
+    font-size: 0.95rem; /* Tamaño nivelado para ambos botones */
+    text-transform: uppercase;
+}
+
+.referir-amigo a {
+    background: white;
+    color: #008000 !important;
+    border: 3px solid #008000;
+    flex: 1;
+    max-width: 350px;
+}
+
+.obtenetuspremios a {
+    background: linear-gradient(135deg, #008000, #4caf50);
+    color: white !important;
+    border: 2px solid white;
+    box-shadow: 0 8px 25px rgba(0, 128, 0, 0.25);
+    animation: bounce 2s infinite;
+    flex: 1;
+    max-width: 350px;
+}
+
+.referir-amigo a:hover, .obtenetuspremios a:hover {
+    transform: translateY(-5px);
+    filter: brightness(1.05);
+}
+
+/* --- FAQ --- */
+.faq-programa details {
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 12px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(0, 128, 0, 0.1);
+}
+
+.faq-programa summary {
+    font-weight: 700;
+    color: #008000;
+    cursor: pointer;
+    padding: 15px 20px;
+    list-style: none;
+}
+
+.faq-programa p {
+    padding: 0 20px 15px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* --- ANIMACIONES Y RESPONSIVE --- */
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-7px); }
+}
+
+@media (max-width: 768px) {
+    .comunidad .titulo-comunidad { font-size: 2rem !important; }
+    .catalogo-container h5 { font-size: 1.2rem; }
+    .viewer-container { height: 300px; }
+    .nav-btn { width: 45px; height: 45px; }
+    .contenedor-botones-puntos { flex-direction: column; padding: 0 20px; }
+    .referir-amigo a, .obtenetuspremios a { max-width: 100%; width: 100%; height: 60px; font-size: 0.9rem; }
+    .paso { flex-direction: column; text-align: center; }
+    .infografia-puntos, .faq-programa { padding: 30px 15px; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

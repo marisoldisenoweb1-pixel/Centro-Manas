@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro Manas - Simuladores</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/simulador.css">
+    <link rel="shortcut icon" href="img/logo centro manas verde.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <a class="a-logo" href="index.html">
+            <img src="img/logo centro manas verde.jpeg" alt="logo">
+            <div class="header-text-container">
+                <h1>centro manas</h1>
+                <h2 class="first-letter-uppercase">El conocimiento que preserva, la formación que humaniza.</h2>
+            </div>
+        </a>
+        <nav class="navegacion">
+            <a href="index.html">inicio</a>
+            <a href="prevencion.html">prevención</a>
+            <a href="autocuidado.html">autocuidado</a>
+            <a href="socorrismo.html">socorrismo</a>
+            <a href="simulador.html">simulador</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="banner">
+            <img width="100%" src="img/Banner simulador.jpg" alt="bannersimulador">
+        </div>
+
+        <div class="main-wrapper">
+            <div class="introsimuladores">
+                <div class="introsimu caja-blanca-estilo">
+                    <h3>Simuladores</h3>
+                    <p>Creamos este apartado para que puedas <strong>practicar y entrenarte en forma permanente y
+                            divertida.</strong>
+                        Te proponemos distintos escenarios a resolver y los actualizaremos en forma periódica para que
+                        puedas abarcar y conocer distintos temas.
+                    </p>
+                </div>
+            </div>
+
+            <section id="simulador-laboral" class="seccion-simulador">
+                <h2 class="titulo-seccion-sim">Simulador de Prevención de Riesgos Laborales</h2>
+                <div class="simulador-container-wrapper">
+                    <div class="simulador-card caja-blanca-estilo" data-json="data/simuladorprev.json">
+                        <h1 class="titulo-simulador"></h1>
+                        <div class="simulador-flex-layout">
+                            <div class="simulador-col-izq">
+                                <div class="imagen-escenario-container">
+                                    <img src="" alt="Imagen del escenario">
+                                </div>
+                            </div>
+                            <div class="simulador-col-der">
+                                <p class="escenario-texto"></p>
+                                <div class="opciones-container"></div>
+                            </div>
+                        </div>
+                        <div class="feedback-mensaje" style="display:none;"></div>
+                        <button class="btn-siguiente-escenario" style="display:none;">Siguiente Escenario</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="simulador-hogar" class="seccion-simulador">
+                <h2 class="titulo-seccion-sim">Simulador de Prevención de Riesgos en el hogar</h2>
+                <div class="simulador-container-wrapper">
+                    <div class="simulador-card caja-blanca-estilo" data-json="data/simuladorhogar.json">
+                        <h1 class="titulo-simulador"></h1>
+                        <div class="simulador-flex-layout">
+                            <div class="simulador-col-izq">
+                                <div class="imagen-escenario-container">
+                                    <img src="" alt="Imagen del escenario">
+                                </div>
+                            </div>
+                            <div class="simulador-col-der">
+                                <p class="escenario-texto"></p>
+                                <div class="opciones-container"></div>
+                            </div>
+                        </div>
+                        <div class="feedback-mensaje" style="display:none;"></div>
+                        <button class="btn-siguiente-escenario" style="display:none;">Siguiente Escenario</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="simulador-autocuidado" class="seccion-simulador">
+                <h2 class="titulo-seccion-sim">Simulador de autocuidado y bienestar</h2>
+                <div class="simulador-container-wrapper">
+                    <div class="simulador-card caja-blanca-estilo" data-json="data/simuladorauto.json">
+                        <h1 class="titulo-simulador"></h1>
+                        <div class="simulador-flex-layout">
+                            <div class="simulador-col-izq">
+                                <div class="imagen-escenario-container">
+                                    <img src="" alt="Imagen del escenario">
+                                </div>
+                            </div>
+                            <div class="simulador-col-der">
+                                <p class="escenario-texto"></p>
+                                <div class="opciones-container"></div>
+                            </div>
+                        </div>
+                        <div class="feedback-mensaje" style="display:none;"></div>
+                        <button class="btn-siguiente-escenario" style="display:none;">Siguiente Escenario</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="simulador-socorrismo" class="seccion-simulador">
+                <h2 class="titulo-seccion-sim">Simulador de socorrismo y primera atención.</h2>
+                <div class="simulador-container-wrapper">
+                    <div class="simulador-card caja-blanca-estilo" data-json="data/simuladorsoco.json">
+                        <h1 class="titulo-simulador"></h1>
+                        <div class="simulador-flex-layout">
+                            <div class="simulador-col-izq">
+                                <div class="imagen-escenario-container">
+                                    <img src="" alt="Imagen del escenario">
+                                </div>
+                            </div>
+                            <div class="simulador-col-der">
+                                <p class="escenario-texto"></p>
+                                <div class="opciones-container"></div>
+                            </div>
+                        </div>
+                        <div class="feedback-mensaje" style="display:none;"></div>
+                        <button class="btn-siguiente-escenario" style="display:none;">Siguiente Escenario</button>
+                    </div>
+                </div>
+            </section>
+
+            <div class="materialgratuitoprev">
+                <a target="_blank" class="boton-simulador-interactivo"
+                    href="https://docs.google.com/forms/d/e/1FAIpQLSelJlaaTyEOPb1t1_lZSAlCNUJ0upAd9RpPDfLYdwoqoH4nfQ/viewform?usp=publish-editor">
+                    QUIERO MI MATERIAL GRATUITO:
+                </a>
+            </div>
+        </div> <div class="contacto" id="contacto">
+            <article class="contacto-info">
+                <div class="texto-contacto">
+                    <h3 class="first-letter-uppercase">contacto</h3>
+                    <h4>Informes y contacto:</h4>
+                    <p>contactocentromanas@gmail.com</p>
+                    <p>Whatsapp al +54 9 11 5388 6845</p>
+                    <p>Lunes a viernes de 9 a 17 hs.</p>
+                    <p>Buenos Aires, Argentina</p>
+                </div>
+            </article>
+            <article class="contacto-mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.4891778540746!2d-58.44375720000001!3d-34.591789799999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb5f442c6735f%3A0x8a824ef8aef78445!2sHumboldt%20837%2C%20C1414CSQ%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1772471109678!5m2!1ses-419!2sar" width="100%" height="250" style="border:0;"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <nav class="navegacion-footer">
+            <a href="comunidad.html">Comunidad Manas</a>
+            <a href="terminos.html">Preguntas Frecuentes</a>
+        </nav>
+        <p>Todos los derechos reservados © - 2025</p>
+        <div class="redes-sociales">
+            <a target="_blank" href="https://www.instagram.com/centromanas/"><i class="fa-brands fa-square-instagram"></i></a>
+            <a target="_blank" href="https://www.facebook.com/centromanas/"><i class="fa-brands fa-square-facebook"></i></a>
+            <a target="_blank" href="https://www.linkedin.com/company/centro-manas-p-a-s/?viewAsMember=true"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+    </footer>
+
+        <button id="btn-subir" class="btn-subir" title="Subir al inicio">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+<script src="js/index.js"></script>
+
+
+    <script src="js/simulador.js"></script>
+</body>
+</html>
+

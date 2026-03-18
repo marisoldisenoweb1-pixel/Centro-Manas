@@ -1,0 +1,76 @@
+[
+    {
+        "titulo": "Levantamiento de Cargas",
+        "escenario": "¿Cuál es la técnica correcta para levantar una caja pesada del suelo, minimizando el riesgo de lesión lumbar?",
+        "imagen": "img/simulador/riesgoslab/levantamcarga.jpg",
+        "opciones": [
+            { "texto": "Inclinar la espalda y mantener las piernas casi rectas.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Doblar las rodillas, mantener la espalda recta, acercar la carga al cuerpo y usar la fuerza de las piernas para levantarse.", "clase": "opcion-celeste", "esCorrecta": true },
+            { "texto": "Levantar primero la caja con los brazos y luego incorporarse.", "clase": "opcion-verde", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Debes usar siempre la fuerza de tus piernas y mantener la espalda recta para proteger tu columna.",
+        "feedbackIncorrecto": "☹️ Lo ideal es doblar las rodillas y mantener la espalda recta 😁, de lo contrario pones en riesgo tu zona lumbar."
+    },
+    {
+        "titulo": "Uso de EPP",
+        "escenario": "Estás en un área de la fábrica donde se generan chispas y partículas voladoras. ¿Qué Equipo de Protección Personal (EPP) es obligatorio y prioritario?",
+        "imagen": "img/simulador/riesgoslab/chispasmaquina.jpg",
+        "opciones": [
+            { "texto": "Gafas o protectores faciales de seguridad para prevenir lesiones oculares.", "clase": "opcion-naranja", "esCorrecta": true },
+            { "texto": "Solo guantes de cuero, ya que la ropa de trabajo es suficiente.", "clase": "opcion-celeste", "esCorrecta": false },
+            { "texto": "Protectores auditivos y calzado de seguridad.", "clase": "opcion-verde", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Muy bien! 😁 Debes utilizar siempre protección ocular o facial ante chispas para evitar lesiones graves e irreversibles.",
+        "feedbackIncorrecto": "☹️ Lo ideal es priorizar siempre tus gafas o careta de seguridad 😁, ya que las chispas pueden causar daños oculares permanentes."
+    },
+    {
+        "titulo": "Rutas de Evacuación",
+        "escenario": "Se activa una alarma de incendio en tu edificio de oficinas. ¿Qué debes hacer inmediatamente?",
+        "imagen": "img/simulador/riesgoslab/rutaevacuacion.jpg",
+        "opciones": [
+            { "texto": "Ir a tu escritorio a buscar tu celular y cartera antes de salir.", "clase": "opcion-celeste", "esCorrecta": false },
+            { "texto": "Usar el ascensor, ya que es la forma más rápida de llegar a la planta baja.", "clase": "opcion-verde", "esCorrecta": false },
+            { "texto": "Dirigirte al punto de encuentro preestablecido siguiendo las señales de evacuación, sin correr y ayudando a quien lo necesite.", "clase": "opcion-naranja", "esCorrecta": true }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Debes dirigirte al punto de encuentro usando siempre las escaleras, nunca utilices los ascensores en una emergencia.",
+        "feedbackIncorrecto": "☹️ Lo ideal es evacuar de inmediato por las escaleras hacia la zona segura 😁, nunca pierdas tiempo con pertenencias ni uses el ascensor."
+    },
+    {
+        "titulo": "Orden y Limpieza (5S)",
+        "escenario": "En el taller, un cable de extensión quedó cruzando un pasillo. ¿Qué riesgo genera esta situación, y qué principio de las 5S se está violando?",
+        "imagen": "img/simulador/riesgoslab/cableordenylimpieza.jpg",
+        "opciones": [
+            { "texto": "Genera riesgo de tropiezo, caída y lesión, violando el principio de *Seiton* (Orden) o *Seiketsu* (Estandarización).", "clase": "opcion-celeste", "esCorrecta": true },
+            { "texto": "Genera riesgo de incendio por sobrecarga y viola el principio de *Seiri* (Clasificación).", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "Genera riesgo de intoxicación y viola el principio de *Shitsuke* (Disciplina).", "clase": "opcion-verde", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Debes mantener siempre los pasillos despejados y cables ordenados para evitar accidentes por tropiezos.",
+        "feedbackIncorrecto": "☹️ Lo ideal es respetar el orden de las áreas de paso 😁, de lo contrario generas riesgos innecesarios de caídas y lesiones."
+    },
+    {
+        "titulo": "Riesgos Químicos (MSDS)",
+        "escenario": "Vas a utilizar un producto químico de limpieza industrial que no conoces. ¿Dónde debes buscar información sobre sus peligros, manejo seguro y primeros auxilios?",
+        "imagen": "img/simulador/riesgoslab/etiquetaproductoquimico.jpg",
+        "opciones": [
+            { "texto": "En la etiqueta del envase, prestando atención únicamente a los pictogramas de peligro.", "clase": "opcion-verde", "esCorrecta": false },
+            { "texto": "Buscando rápidamente el nombre del producto en Google.", "clase": "opcion-naranja", "esCorrecta": false },
+            { "texto": "En la Hoja de Datos de Seguridad del Material (MSDS/FDS) suministrada por el fabricante, la cual debe estar disponible en el lugar de trabajo.", "clase": "opcion-celeste", "esCorrecta": true }
+        ],
+        "feedbackCorrecto": "¡Excelente! 😁 Debes consultar siempre la Hoja de Seguridad (MSDS/FDS) para conocer el manejo correcto y los riesgos del producto químico.",
+        "feedbackIncorrecto": "☹️ Lo ideal es acudir siempre a la Hoja de Datos de Seguridad oficial 😁, ya que es la única fuente con la información técnica completa."
+    },
+    {
+        "titulo": "Trabajos en Altura",
+        "escenario": "Vas a subir a una escalera de mano para alcanzar un estante alto. ¿Qué práctica de seguridad es *incorrecta*?",
+        "imagen": "img/simulador/riesgoslab/usoescalera.jpg",
+        "opciones": [
+            { "texto": "Asegurarte de que la escalera esté sobre una superficie estable y no deslizante.", "clase": "opcion-celeste", "esCorrecta": false },
+            { "texto": "Estirarte lateralmente para alcanzar un objeto lejano, sin bajar y mover la escalera.", "clase": "opcion-naranja", "esCorrecta": true },
+            { "texto": "Subir sujetándote de los peldaños, y nunca subiendo por el último o anteúltimo peldaño.", "clase": "opcion-verde", "esCorrecta": false }
+        ],
+        "feedbackCorrecto": "¡Correcto! 😁 Debes mantener siempre tu centro de gravedad dentro de la escalera y moverla si es necesario, nunca te estires lateralmente.",
+        "feedbackIncorrecto": "☹️ Lo ideal es bajar y reubicar la escalera para alcanzar objetos lejanos 😁, estirarse lateralmente es la causa principal de vuelcos y caídas."
+    }
+]
+
+

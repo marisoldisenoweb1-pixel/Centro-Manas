@@ -1,0 +1,135 @@
+/* ==========================================================================
+   ESTILOS ESPECÍFICOS - PÁGINA TÉRMINOS Y FAQ
+   ========================================================================== */
+
+.terminos {
+    padding: 20px 0;
+}
+
+.termycond {
+    padding: 40px;
+}
+
+.tituloterminos {
+    font-size: 2.2rem;
+    color: #008000;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.vigencia {
+    font-style: italic;
+    color: #666;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 0.9rem;
+}
+
+.faq-subtitulo {
+    font-size: 1.4rem;
+    color: #008000;
+    margin: 40px 0 20px 0;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+}
+
+.faq-subtitulo i {
+    margin-right: 10px;
+    font-size: 1.1rem;
+}
+
+/* --- ESTILO DE ACORDEONES (Details/Summary) --- */
+.summary-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+details {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+}
+
+/* Cuando el acordeón está abierto */
+details[open] {
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border-color: #008000;
+}
+
+summary {
+    padding: 18px 25px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none; /* Quita la flecha por defecto */
+    position: relative;
+    color: #333;
+    transition: color 0.3s;
+    font-size: 1.05rem;
+}
+
+/* Flecha personalizada usando FontAwesome o Pseudo-elemento */
+summary::after {
+    content: '+';
+    position: absolute;
+    right: 25px;
+    font-size: 1.4rem;
+    color: #008000;
+    transition: transform 0.3s ease;
+}
+
+details[open] summary::after {
+    content: '−';
+    transform: rotate(180deg);
+}
+
+summary:hover {
+    color: #008000;
+    background-color: #f0f0f0;
+}
+
+/* Contenido dentro del acordeón */
+.faq-content {
+    padding: 0 25px 25px 25px;
+    line-height: 1.6;
+    color: #444;
+    animation: slideDown 0.4s ease-out;
+}
+
+.faq-content strong {
+    color: #008000;
+}
+
+/* Animación suave al abrir */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .termycond {
+        padding: 20px;
+    }
+    
+    .tituloterminos {
+        font-size: 1.8rem;
+    }
+
+    summary {
+        padding: 15px;
+        font-size: 1rem;
+    }
+}
+
+
+
